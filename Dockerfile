@@ -1,4 +1,4 @@
-FROM node:26.13.1-alpine
+FROM node:26.14.0-alpine
 
 RUN npm install --global --allow-scripts=pnpm pnpm@12.25.1
 WORKDIR /app
