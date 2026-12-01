@@ -21,9 +21,9 @@ export const env = createEnv({
         AWS_ACCESS_KEY_ID: z.string().optional(),
         AWS_SECRET_ACCESS_KEY: z.string().optional(),
         S3_BUCKET_NAME: z.string().optional(),
-        S3_PUBLIC_BASE_URL: z.string().url().optional(),
+        S3_PUBLIC_BASE_URL: z.url().optional(),
         NVIDIA_API_KEY: z.string().optional(),
-        NVIDIA_BASE_URL: z.string().url().optional(),
+        NVIDIA_BASE_URL: z.url().optional(),
         NVIDIA_MODEL: z.string().optional(),
         NVIDIA_MODELS: z.string().optional(),
         OLLAMA_BASE_URL: z
@@ -34,7 +34,7 @@ export const env = createEnv({
     },
 
     client: {
-        NEXT_PUBLIC_APP_URL: z.string().url(),
+        NEXT_PUBLIC_APP_URL: z.url(),
     },
 
     runtimeEnv: {

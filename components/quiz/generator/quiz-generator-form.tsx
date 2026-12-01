@@ -30,7 +30,7 @@ export default function QuizGeneratorForm() {
     const [questions, setQuestions] = useState<string[]>([]);
     const [loading, setLoading] = useState(false);
 
-    const handleSubmit = async (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
         e.preventDefault();
         setLoading(true);
         setQuestions([]);

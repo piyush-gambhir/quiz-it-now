@@ -318,7 +318,7 @@ quiz-it-now/
 ### Prerequisites
 
 - **Node.js 26.13.1** for local development (Node Vercel selects Node 26 through `engines.node`)
-- **pnpm 12.23.0**
+- **pnpm 12.25.1**
 - **MongoDB** (local or Atlas cluster)
 - **NVIDIA API Key** (primary) or **OpenAI API Key** (fallback)
 - **AWS Account** (for S3 file uploads - optional but recommended)

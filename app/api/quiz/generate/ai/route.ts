@@ -1,4 +1,4 @@
-import { generateObject } from 'ai';
+import { Output, generateText } from 'ai';
 import { load } from 'cheerio';
 import { PDFParse } from 'pdf-parse';
 import { YoutubeTranscript } from 'youtube-transcript';
@@ -41,7 +41,7 @@ const DEFAULT_USER_AGENT =
 const fileInputSchema = z.object({
     name: z.string().min(1),
     type: z.string().min(1),
-    url: z.string().url(),
+    url: z.url(),
 });
 
 const generateQuizRequestSchema = z
@@ -58,7 +58,7 @@ const generateQuizRequestSchema = z
     .superRefine((value, ctx) => {
         if (value.inputType === 'file' && typeof value.input === 'string') {
             ctx.addIssue({
-                code: z.ZodIssueCode.custom,
+                code: 'custom',
                 message: 'File input must include a file object.',
                 path: ['input'],
             });
@@ -69,7 +69,7 @@ const generateQuizRequestSchema = z
             typeof value.input !== 'string'
         ) {
             ctx.addIssue({
-                code: z.ZodIssueCode.custom,
+                code: 'custom',
                 message: `${value.inputType} input must be a string.`,
                 path: ['input'],
             });
@@ -221,15 +221,15 @@ async function generateQuizFromPrompt(
     for (const model of modelCandidates) {
         for (let attempt = 1; attempt <= 2; attempt += 1) {
             try {
-                const { object } = await generateObject({
+                const { output } = await generateText({
                     model: getNvidiaChatModel(model),
-                    schema: generatedQuizSchema,
+                    output: Output.object({ schema: generatedQuizSchema }),
                     prompt,
                     temperature: 0.3,
                 });
 
                 const quiz = sanitizeGeneratedQuiz(
-                    object,
+                    output,
                     difficulty,
                     numberOfQuestions,
                 );

@@ -8,7 +8,7 @@ export default function LogoutPage() {
     useEffect(() => {
         const timer = setTimeout(() => {
             void signOut({
-                callbackUrl: '/login',
+                redirectTo: '/login',
                 redirect: true,
             });
         }, 1200);
