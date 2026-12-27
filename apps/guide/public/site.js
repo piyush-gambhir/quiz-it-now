@@ -34,3 +34,16 @@ copy.addEventListener('click', async () => {
         status.textContent = 'Copy';
     }, 2100);
 });
+
+const answers = document.querySelectorAll('.quiz button');
+answers.forEach((answer, i) =>
+    answer.addEventListener('click', () => {
+        answers.forEach((item) =>
+            item.setAttribute('aria-pressed', String(item === answer)),
+        );
+        document.querySelector('.surface output').textContent =
+            i === 1
+                ? 'Correct. The leaves absorb carbon dioxide.'
+                : 'Try again. Oxygen is released in this process.';
+    }),
+);

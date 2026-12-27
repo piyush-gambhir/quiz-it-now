@@ -37,19 +37,14 @@
                         href="https://github.com/piyush-gambhir/quiz-it-now#readme"
                         >Docs</a
                     ><a href="https://github.com/piyush-gambhir/quiz-it-now"
-                        >GitHub
-                        <svg
-                            aria-hidden="true"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.8"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                        >
-                            <path d="M7 7h10v10" />
-                            <path d="M7 17 17 7" /></svg
-                    ></a>
+                        ><img
+                            class="mark"
+                            src="brands/github.png"
+                            alt=""
+                            width="24"
+                            height="24"
+                        />GitHub</a
+                    >
                 </nav>
                 <div class="pitch">
                     <div>
@@ -65,9 +60,8 @@
                             >
                                 <path d="m18 16 4-4-4-4" />
                                 <path d="m6 8-4 4 4 4" />
-                                <path d="m14.5 4-5 16" />
-                            </svg>
-                            Developer guide</small
+                                <path d="m14.5 4-5 16" /></svg
+                            >Developer guide · Open source</small
                         >
                         <h1>Turn study material into quizzes</h1>
                         <p>
@@ -107,45 +101,88 @@
                             ></a>
                         </div>
                     </div>
-                    <div class="art">
-                        <div class="tile">
-                            <svg
-                                aria-hidden="true"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.8"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                            >
-                                <path
-                                    d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
-                                />
-                                <path d="M22 10v6" />
-                                <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
-                            </svg>
-                        </div>
-                        <div class="badge">
-                            <svg
-                                aria-hidden="true"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.8"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                            >
-                                <path d="M20 6 9 17l-5-5" /></svg
-                            >Paste notes
+                    <div
+                        role="group"
+                        class="showcase quiz"
+                        aria-label="Interactive preview"
+                    >
+                        <div class="surface">
+                            <div class="chrome">
+                                <svg
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path
+                                        d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+                                    />
+                                    <path d="M22 10v6" />
+                                    <path
+                                        d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"
+                                    /></svg
+                                ><strong>QuizItNow</strong><small>Sample</small>
+                            </div>
+                            <small>Source · Biology</small>
+                            <p>
+                                Leaves absorb carbon dioxide during
+                                photosynthesis.
+                            </p>
+                            <b>Which gas do leaves absorb?</b>
+                            <div class="switch">
+                                <button type="button" aria-pressed="false">
+                                    Oxygen</button
+                                ><button type="button" aria-pressed="false">
+                                    Carbon dioxide
+                                </button>
+                            </div>
+                            <output>Choose an answer</output>
                         </div>
                     </div>
                 </div>
             </div>
+            <div class="partners">
+                <span
+                    ><img
+                        class="mark"
+                        src="brands/mongodb.png"
+                        alt=""
+                        width="24"
+                        height="24"
+                    />MongoDB</span
+                ><span
+                    ><img
+                        class="mark"
+                        src="brands/next.png"
+                        alt=""
+                        width="24"
+                        height="24"
+                    />Next.js</span
+                ><span
+                    ><img
+                        class="mark"
+                        src="brands/typescript.png"
+                        alt=""
+                        width="24"
+                        height="24"
+                    />TypeScript</span
+                >
+            </div>
         </header>
         <main class="wrap">
+            <div class="story">
+                <h2>Check a question against its source</h2>
+                <p>
+                    Try this sample quiz. Pick an answer to reveal the reason,
+                    then compare it with the original sentence.
+                </p>
+            </div>
             <section id="examples">
                 <div>
-                    <h2>How it works</h2>
+                    <h2>Walkthrough</h2>
                     <div class="choices" role="group" aria-label="Examples">
                         <button aria-controls="panel-0" aria-pressed="true">
                             Text</button
@@ -217,6 +254,102 @@ pnpm dev</code></pre>
                     </button>
                 </div>
             </section>
+            <section class="notes">
+                <div>
+                    <h2>Common questions</h2>
+                    <a
+                        href="https://github.com/piyush-gambhir/quiz-it-now#readme"
+                        ><svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="M12 5v16" />
+                            <path
+                                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+                            />
+                        </svg>
+                        Project guide
+                        <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="M7 7h10v10" />
+                            <path d="M7 17 17 7" /></svg
+                    ></a>
+                </div>
+                <div>
+                    <details>
+                        <summary>
+                            How do I test a first generation?<svg
+                                aria-hidden="true"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <p>
+                            Use a short paragraph containing one clear fact.
+                            Verify the question, answer and distractors against
+                            the original text.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>
+                            What runs locally?<svg
+                                aria-hidden="true"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <p>
+                            The web application connects to MongoDB and the
+                            configured authentication and AI services. Keep
+                            secrets in .env.local.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>
+                            Can I test a PDF?<svg
+                                aria-hidden="true"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path d="m6 9 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <p>
+                            Use a short text-based PDF that you have permission
+                            to share. Check extracted facts before distributing
+                            the quiz.
+                        </p>
+                    </details>
+                </div>
+            </section>
         </main>
         <footer>
             <div class="wrap">
@@ -252,6 +385,10 @@ pnpm dev</code></pre>
                         <path d="M7 7h10v10" />
                         <path d="M7 17 17 7" /></svg
                 ></a>
+            </div>
+            <div class="credit">
+                Independent project. Product names and logos belong to their
+                respective owners. <a href="brands/sources.md">Logo sources</a>
             </div>
         </footer>
     </body>
