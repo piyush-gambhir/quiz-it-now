@@ -48,21 +48,6 @@
                 </nav>
                 <div class="pitch">
                     <div>
-                        <small
-                            ><svg
-                                aria-hidden="true"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="1.8"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                            >
-                                <path d="m18 16 4-4-4-4" />
-                                <path d="m6 8-4 4 4 4" />
-                                <path d="m14.5 4-5 16" /></svg
-                            >Developer guide · Open source</small
-                        >
                         <h1>Turn study material into quizzes</h1>
                         <p>
                             Run QuizItNow locally to generate quizzes from
@@ -101,49 +86,11 @@
                             ></a>
                         </div>
                     </div>
-                    <div
-                        role="group"
-                        class="showcase quiz"
-                        aria-label="Interactive preview"
-                    >
-                        <div class="surface">
-                            <div class="chrome">
-                                <svg
-                                    aria-hidden="true"
-                                    viewBox="0 0 24 24"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                >
-                                    <path
-                                        d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
-                                    />
-                                    <path d="M22 10v6" />
-                                    <path
-                                        d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"
-                                    /></svg
-                                ><strong>QuizItNow</strong><small>Sample</small>
-                            </div>
-                            <small>Source · Biology</small>
-                            <p>
-                                Leaves absorb carbon dioxide during
-                                photosynthesis.
-                            </p>
-                            <b>Which gas do leaves absorb?</b>
-                            <div class="switch">
-                                <button type="button" aria-pressed="false">
-                                    Oxygen</button
-                                ><button type="button" aria-pressed="false">
-                                    Carbon dioxide
-                                </button>
-                            </div>
-                            <output>Choose an answer</output>
-                        </div>
-                    </div>
                 </div>
             </div>
+            <a class="print-scene" href="#preview"
+                ><span><strong>Practice quiz</strong>Try the preview</span></a
+            >
             <div class="partners">
                 <span
                     ><img
@@ -173,12 +120,67 @@
             </div>
         </header>
         <main class="wrap">
-            <div class="story">
-                <h2>Check a question against its source</h2>
-                <p>
-                    Try this sample quiz. Pick an answer to reveal the reason,
-                    then compare it with the original sentence.
-                </p>
+            <div id="preview">
+                <div class="story">
+                    <small
+                        ><svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="m18 16 4-4-4-4" />
+                            <path d="m6 8-4 4 4 4" />
+                            <path d="m14.5 4-5 16" /></svg
+                        >Developer guide · Open source</small
+                    >
+                    <h2>Check a question against its source</h2>
+                    <p>
+                        Try this sample quiz. Pick an answer to reveal the
+                        reason, then compare it with the original sentence.
+                    </p>
+                </div>
+                <div
+                    role="group"
+                    class="showcase quiz"
+                    aria-label="Interactive preview"
+                >
+                    <div class="surface">
+                        <div class="chrome">
+                            <svg
+                                aria-hidden="true"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            >
+                                <path
+                                    d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+                                />
+                                <path d="M22 10v6" />
+                                <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg
+                            ><strong>QuizItNow</strong><small>Sample</small>
+                        </div>
+                        <small>Source · Biology</small>
+                        <p>
+                            Leaves absorb carbon dioxide during photosynthesis.
+                        </p>
+                        <b>Which gas do leaves absorb?</b>
+                        <div class="switch">
+                            <button type="button" aria-pressed="false">
+                                Oxygen</button
+                            ><button type="button" aria-pressed="false">
+                                Carbon dioxide
+                            </button>
+                        </div>
+                        <output>Choose an answer</output>
+                    </div>
+                </div>
             </div>
             <section id="examples">
                 <div>
